@@ -1,0 +1,54 @@
+class Wisata {
+  List<Map<String, String>> data = [
+    {
+      'title': 'Curug Cibereum',
+      'image': 'images/cibereum.jpg',
+      'description': 'Curug Cibeureum adalah salah satu air terjun terindah yang terletak di kawasan Taman Nasional Gunung Gede Pangrango, Cianjur. Air terjun ini memiliki ketinggian sekitar 50 meter dengan debit air yang cukup deras dan jernih. Untuk mencapai lokasi ini, pengunjung harus melakukan trekking sekitar 2-3 jam melewati jalur pendakian yang menantang namun menyajikan pemandangan hutan tropis yang memukau. Sepanjang perjalanan, Anda akan disuguhi udara sejuk khas pegunungan, kicauan burung, dan flora fauna endemik. Curug Cibeureum sangat cocok untuk pecinta alam dan petualangan. Fasilitas yang tersedia cukup memadai dengan pos-pos istirahat di sepanjang jalur. Waktu terbaik berkunjung adalah saat musim kemarau untuk keamanan pendakian.'
+    },
+    {
+      'title': 'Kebun Raya Cibodas',
+      'image': 'images/cibodas.jpg',
+      'description': 'Kebun Raya Cibodas merupakan kebun botani yang terletak di kaki Gunung Gede, Cianjur, dengan ketinggian 1.300-1.425 mdpl. Didirikan pada tahun 1852, kebun raya ini memiliki luas lebih dari 125 hektar dan menjadi rumah bagi lebih dari 4.000 spesies tumbuhan dari berbagai belahan dunia. Koleksi unggulannya meliputi berbagai jenis lumut, anggrek, pakis, dan tumbuhan pegunungan tropis lainnya. Kebun Raya Cibodas memiliki iklim sejuk dengan suhu rata-rata 18-20°C, sangat ideal untuk berjalan-jalan santai bersama keluarga. Terdapat pula rumah kaca, taman sakura yang mekar di bulan Januari-Februari, air terjun mini, dan area piknik. Fasilitas lengkap seperti toilet, mushola, kafe, dan area parkir luas tersedia untuk kenyamanan pengunjung. Tempat ini cocok untuk edukasi, fotografi, dan refreshing.'
+    },
+    {
+      'title': 'Curug Citambur',
+      'image': 'images/citambur.jpg',
+      'description': 'Curug Citambur adalah destinasi wisata air terjun yang terletak di Kabupaten Cianjur dengan ketinggian sekitar 100 meter. Air terjun ini memiliki debit air yang cukup deras dengan air yang sangat jernih dan dingin. Keunikan Curug Citambur terletak pada kolam alami di bawahnya yang cukup dalam dan luas, memungkinkan pengunjung untuk berenang dan berendam. Area sekitar air terjun dikelilingi oleh pepohonan rindang dan bebatuan besar yang menambah kesan alami. Selain air terjun utama, terdapat pula beberapa curug kecil di sekitarnya yang tak kalah indah. Fasilitas yang tersedia meliputi gazebo untuk istirahat, warung makan, toilet, dan area parkir. Terdapat juga penginapan sederhana bagi yang ingin bermalam. Akses menuju lokasi cukup mudah dengan kendaraan pribadi. Curug Citambur sangat cocok untuk wisata keluarga, camping, dan aktivitas outdoor lainnya.'
+    },
+    {
+      'title': 'Situs Gunung Padang',
+      'image': 'images/gpadang.jpg',
+      'description': 'Situs Gunung Padang adalah situs arkeologi megalitikum terbesar di Asia Tenggara yang terletak di Desa Karyamukti, Kecamatan Campaka, Cianjur. Situs ini berada di ketinggian sekitar 885 mdpl dan terdiri dari lima teras dengan luas total mencapai 900 meter persegi. Struktur megalitikum di situs ini tersusun dari ribuan batuan andesit yang disusun secara geometris dan teratur. Penelitian arkeologi menunjukkan bahwa situs ini diperkirakan berusia lebih dari 5.000 tahun, bahkan beberapa peneliti meyakini bisa mencapai 20.000 tahun, menjadikannya salah satu struktur buatan manusia tertua di dunia. Dari puncak situs, pengunjung dapat menikmati panorama Gunung Gede-Pangrango yang menakjubkan. Situs Gunung Padang bukan hanya menawarkan nilai sejarah dan arkeologi, tetapi juga pemandangan alam yang indah. Terdapat museum kecil yang menampilkan artefak dan informasi tentang situs. Cocok untuk wisata edukatif, spiritual, dan fotografi.'
+    },
+    {
+      'title': 'Curug Ngebul',
+      'image': 'images/ngebul.jpg',
+      'description': 'Curug Ngebul adalah hidden gem di Cianjur yang belum banyak dikunjungi wisatawan. Air terjun ini terletak di kawasan yang masih sangat asri dan alami dengan ketinggian sekitar 30 meter. Nama "Ngebul" berasal dari fenomena unik dimana air terjun ini mengeluarkan percikan air yang membentuk kabut tipis (ngebul) saat terkena sinar matahari. Untuk mencapai lokasi ini, pengunjung harus melakukan trekking sekitar 1-2 jam melewati hutan belantara, persawahan, dan menyeberangi sungai kecil. Meskipun aksesnya cukup menantang, keindahan alam yang ditawarkan sangat sepadan. Air di Curug Ngebul sangat jernih dan segar, dengan kolam alami yang cocok untuk berendam. Suasana di sekitar air terjun sangat tenang dan damai, jauh dari keramaian. Belum banyak fasilitas di lokasi ini sehingga pengunjung disarankan membawa bekal sendiri. Curug Ngebul sangat direkomendasikan untuk pecinta alam sejati dan fotografer yang ingin menangkap keindahan alam yang masih perawan.'
+    },
+    {
+      'title': 'Taman Nasional Gunung Gede Pangrango',
+      'image': 'images/pangrango.jpg',
+      'description': 'Taman Nasional Gunung Gede Pangrango (TNGGP) adalah salah satu taman nasional tertua di Indonesia yang ditetapkan sejak tahun 1980. Terletak di Jawa Barat dengan luas sekitar 24.270 hektar, taman nasional ini mencakup dua gunung utama: Gunung Gede (2.958 mdpl) dan Gunung Pangrango (3.019 mdpl). TNGGP menjadi habitat bagi lebih dari 250 jenis burung, 100 jenis mamalia termasuk macan tutul jawa, surili, owa jawa, dan berbagai satwa langka lainnya. Vegetasi di taman nasional ini sangat beragam, mulai dari hutan hujan tropis dataran rendah hingga hutan ericaceous di puncak gunung. Terdapat beberapa jalur pendakian yang bisa dipilih seperti Cibodas, Gunung Putri, dan Salabintana. Selain mendaki, pengunjung juga bisa menikmati air terjun, mata air panas, dan telaga alami seperti Telaga Biru dan Telaga Warna. TNGGP dilengkapi dengan fasilitas camping ground, shelter, dan pos pendakian. Tempat ini wajib dikunjungi oleh pecinta hiking, fotografi alam, dan peneliti biodiversitas.'
+    },
+    {
+      'title': 'Sevillage',
+      'image': 'images/sevillage.png',
+      'description': 'Sevillage adalah destinasi wisata alam dan budaya yang terletak di kawasan Puncak Pass, Cianjur, dengan konsep European village yang menarik. Dengan luas sekitar 10 hektar, tempat ini menawarkan suasana pedesaan Eropa di tengah alam pegunungan Indonesia. Sevillage menampilkan bangunan-bangunan bergaya Eropa klasik, taman bunga yang tertata rapi, dan spot foto Instagram-able yang tersebar di seluruh area. Pengunjung dapat menikmati berbagai aktivitas seperti bersepeda, horse riding, feeding animals di mini farm, dan berkebun. Terdapat juga restoran dan kafe yang menyajikan menu Western dan Indonesia dengan pemandangan pegunungan yang memukau. Area playground untuk anak-anak dilengkapi dengan permainan edukatif dan aman. Sevillage juga menyediakan villa dan cottage untuk menginap dengan desain yang nyaman dan instagramable. Udara sejuk dengan suhu 18-24°C membuat tempat ini sangat nyaman dikunjungi kapan saja. Cocok untuk liburan keluarga, pre-wedding, gathering, atau sekadar refreshing di akhir pekan.'
+    },
+    {
+      'title': 'Taman Bunga Nusantara',
+      'image': 'images/tbunga.jpg',
+      'description': 'Taman Bunga Nusantara adalah destinasi wisata bunga terbesar dan terindah di Indonesia yang terletak di Puncak, Cianjur. Dengan luas lebih dari 35 hektar, taman ini menampilkan lebih dari 2.000 spesies tanaman bunga dari berbagai belahan dunia yang ditata dalam berbagai tema taman. Pengunjung dapat menjelajahi Taman Mawar dengan koleksi ratusan jenis mawar, Taman Perancis dengan desain geometris yang elegan, Taman Jepang dengan ornamen khas seperti pagoda dan jembatan, Taman Bali dengan nuansa tropis, hingga Taman Labirin yang menantang. Terdapat juga rumah kaca dengan koleksi tanaman tropis dan sub-tropis, taman air dengan berbagai tanaman akuatik, serta area konservasi tanaman langka. Fasilitas yang tersedia sangat lengkap meliputi toko bunga dan tanaman hias, restoran, kafe, mushola, toilet, dan area parkir luas. Taman Bunga Nusantara juga sering menjadi lokasi pre-wedding dan acara outdoor. Dengan suhu sejuk berkisar 18-25°C, tempat ini sangat nyaman untuk dikunjungi bersama keluarga, pasangan, atau rombongan wisata.'
+    },
+    {
+      'title': 'Little Venice',
+      'image': 'images/venice.jpg',
+      'description': 'Little Venice Kota Bunga adalah kompleks wisata yang terinspirasi dari keindahan kota Venice, Italia. Terletak di kawasan Puncak, Cianjur, tempat ini menghadirkan suasana romantis ala Eropa dengan kanal-kanal air buatan yang mengelilingi bangunan-bangunan bergaya Venetian. Pengunjung dapat menaiki gondola dan berkeliling menyusuri kanal sambil menikmati arsitektur bangunan berwarna-warni yang fotogenik. Terdapat berbagai restoran dan kafe dengan menu Western dan Oriental yang bisa dinikmati di tepi kanal. Area Little Venice juga dilengkapi dengan berbagai spot foto menarik seperti jembatan-jembatan kecil, plaza dengan air mancur, dan replika landmark Venice. Di malam hari, kawasan ini semakin cantik dengan lampu-lampu yang menerangi kanal dan bangunan. Selain wisata kanal, terdapat juga area bermain anak, toko souvenir, dan galeri seni. Udara sejuk khas Puncak dengan suhu 18-23°C membuat pengalaman berkunjung semakin menyenangkan. Little Venice sangat cocok untuk wisata keluarga, kencan romantis, atau sekadar hunting foto aesthetic. Jangan lupa mencoba naik gondola untuk pengalaman yang lebih berkesan!'
+    },
+    {
+      'title': 'Wisata Cirata Jangari',
+      'image': 'images/jangari.jpeg',
+      'description': 'Wisata Cirata Jangari adalah destinasi wisata alam yang menawarkan keindahan waduk Cirata dari sudut pandang yang spektakuler. Terletak di Kabupaten Cianjur, Jawa Barat, tempat ini menyajikan panorama waduk terbesar di Indonesia dengan latar belakang pegunungan yang memesona. Pengunjung dapat menikmati berbagai aktivitas air seperti berperahu keliling waduk, memancing ikan air tawar, atau sekadar bersantai di tepi waduk sambil menikmati angin sepoi-sepoi. Terdapat juga floating restaurant atau rumah makan apung yang menyajikan menu seafood segar hasil tangkapan lokal dengan pemandangan waduk yang indah. Area Jangari juga memiliki beberapa spot foto menarik dengan latar belakang waduk dan pegunungan. Fasilitas yang tersedia meliputi gazebo untuk istirahat, toilet, mushola, area parkir, dan warung makan. Bagi yang ingin merasakan pengalaman menginap di atas air, tersedia cottage apung dengan fasilitas lengkap. Waktu terbaik berkunjung adalah saat sore hari untuk menikmati sunset yang memukau di atas waduk. Suhu udara yang sejuk berkisar 22-28°C membuat wisata ini nyaman dikunjungi sepanjang tahun. Cirata Jangari cocok untuk wisata keluarga, gathering, atau sekadar melepas penat dari rutinitas.'
+    },
+  ];
+}
